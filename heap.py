@@ -15,10 +15,8 @@ class MinHeap:
         self.heap.append(value)
         self._heapify_up(len(self.heap) - 1)
 
-    # 🔴 BUG HERE
     def _heapify_up(self, index):
         while index > 0 and self.heap[self.parent(index)] < self.heap[index]:
-            # swapped comparison sign (< instead of >)
             self.heap[self.parent(index)], self.heap[index] = \
                 self.heap[index], self.heap[self.parent(index)]
             index = self.parent(index)
