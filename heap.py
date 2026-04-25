@@ -17,9 +17,8 @@ class MinHeap:
 
     def _heapify_up(self, index):
         while index > 0 and self.heap[self.parent(index)] < self.heap[index]:
-            self.heap[self.parent(index)], self.heap[index] = \
-                self.heap[index], self.heap[self.parent(index)]
-            index = self.parent(index)
+            self.heap[self.parent(index)], self.heap[index] = self.heap[index], self.heap[self.parent(index)]
+        # Removed return statement as it was not present in the original code
 
     def extract_min(self):
         if not self.heap:
