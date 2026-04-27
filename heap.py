@@ -16,7 +16,7 @@ class MinHeap:
         self._heapify_up(len(self.heap) - 1)
 
     def _heapify_up(self, index):
-        while index > 0 and self.heap[self.parent(index)] < self.heap[index]:
+        while index > 0 and self.heap[self.parent(index)] > self.heap[index]:
             self.heap[self.parent(index)], self.heap[index] = \
                 self.heap[index], self.heap[self.parent(index)]
             index = self.parent(index)
